@@ -1,0 +1,20 @@
+#include <stdio.h>
+int main()
+{
+   float a, b, sum, difference, product, quotient;
+    printf("Enter a number :", a);
+    scanf("%f", &a);
+    
+    printf("Enter a number :", b);
+    scanf("%f", &b);
+    
+    printf("Sum is : %.2f \n", a + b);
+    
+    printf("Difference is : %.2f \n", a - b);
+    
+    printf("Prodcut is : %.2f \n", a * b);
+    
+    printf("Quotient is : %.2f \n", a / b);
+
+    return 0;
+}
